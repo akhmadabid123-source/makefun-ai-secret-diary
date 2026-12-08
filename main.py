@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "He asked me to write the apology he owes his team, then asked me to make it sound like he meant it."
+LINE = "He asked me to remember everything for him, then got angry when I remembered what he told me to forget."
 
 
 def main() -> None:
