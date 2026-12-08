@@ -1,3 +1,5 @@
+# Python bytecode produced by local test runs
 __pycache__/
 *.pyc
+# Harness output directory used by local runs
 /output/
