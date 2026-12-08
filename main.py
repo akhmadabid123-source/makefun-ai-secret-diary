@@ -1,4 +1,4 @@
-"""The AI's Secret Diary: One Brutally Honest Line (make.fun program/v1 entry)."""
+"""The AI's Secret Diary: One Brutally Honest Line (make.fun program entry, v2)."""
 
 import os
 
